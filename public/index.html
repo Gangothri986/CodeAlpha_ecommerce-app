@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CodeCart — Shop</title>
+<link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="hero-eyebrow">24 goods · fairly priced · in stock</p>
+      <h1>Good stuff,<br /><em>stocked simply.</em></h1>
+      <p class="hero-sub">Electronics, home goods, and everyday essentials — picked for quality, not hype.</p>
+      <a href="#shop" class="btn hero-btn">Shop the catalog ↓</a>
+    </div>
+  </section>
+
+  <main class="container" id="shop">
+    <h1 class="page-title">Shop our products</h1>
+    <p class="page-subtitle" id="page-subtitle">Browse everything we have in stock.</p>
+
+    <div class="category-bar" id="category-bar"></div>
+    <div class="product-grid" id="product-grid"></div>
+    <div id="empty-state" class="empty-state" style="display:none;">
+      No products matched your search.
+    </div>
+  </main>
+
+  <footer class="site-footer">CodeCart Demo Store &middot; Built with Express &amp; SQLite</footer>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/index.js"></script>
+</body>
+</html>
